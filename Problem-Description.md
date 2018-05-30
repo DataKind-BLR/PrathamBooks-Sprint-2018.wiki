@@ -1,1 +1,1 @@
-Place holder for Problem Description
+Pratham Books StoryWeaver platform has 8000+ books in 113 languages (70+ International languages and 30+ Indian Languages) distributed across 25+ categories, hundred of tags. As StoryWeaver scales up to host 20K stories in next year or so, discoverability of books (inside the StoryWeaver platform as well as across web via search engines) could be a challenge. DataKind intends to use Machine Learning/Natural Language Processing for solving this potential issue. 
