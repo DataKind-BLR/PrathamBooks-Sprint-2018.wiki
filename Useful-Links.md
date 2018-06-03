@@ -11,6 +11,8 @@
 
 ## Getting started with Python
 1. http://learnpython.org/
+2. https://developers.google.com/edu/python/
+3. https://www.dataquest.io/m/1/python-basics
 
 ## Getting started with Jupyter 
 1. Notebooks - https://jupyter-notebook.readthedocs.io/en/stable/
