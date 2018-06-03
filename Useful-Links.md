@@ -24,3 +24,5 @@
 3. NLTK - https://nltk.readthedocs.io/en/latest/
 
 ## Getting started with Superset
+1. https://superset.incubator.apache.org/tutorial.html
+2. https://shuaiw.github.io/2017/08/26/building-beautiful-dashboards-with-superset.html
