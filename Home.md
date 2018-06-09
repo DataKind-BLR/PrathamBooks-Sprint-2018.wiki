@@ -16,6 +16,10 @@ In next few years, Pratham Books aims to increase the number of quality stories 
 
 **Source:** Read more about StoryWeaver [here](http://www.prathambooks.org/about-us) and [here](https://www.google.org/our-work/education/storyweaver/).
 
+
+### StoryWeaver's call for action for DataKind Bangalore's Sprint ([Link](https://storyweaver.org.in/v0/blog_posts/261-are-you-ready-for-the-datakind-bangalore-sprint-2018))
+
+
 ### Further Reading and Watching:
 
 - Google.org's partnership with Pratham Books ([Link](https://www.google.org/our-work/education/storyweaver/))
