@@ -34,3 +34,7 @@ Here are the different methodologies which can be utilized for building prototyp
         - TextRank 
       - Abstraction Based Techniques
 
+#### Reference
+- Blog : Natural Language Processing is Fun : [Link](https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e)
+- Blog : A Practitioner's Guide to Natural Language Processing (Part I) : [Link](https://towardsdatascience.com/a-practitioners-guide-to-natural-language-processing-part-i-processing-understanding-text-9f4abfd13e72)
+- Text Analytics with Python (Chapter 4 : Text Summarization) : [github Link](https://github.com/dipanjanS/text-analytics-with-python/tree/master/Old_Edition_v1/notebooks/Ch05_Text_Summarization)
