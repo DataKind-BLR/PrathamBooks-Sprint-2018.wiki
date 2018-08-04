@@ -23,6 +23,7 @@
 2. Scikit Learn - http://sklearn-features.readthedocs.io/en/latest/
 3. NLTK - https://nltk.readthedocs.io/en/latest/
 
-## Getting started with Superset
-1. https://superset.incubator.apache.org/tutorial.html
-2. https://shuaiw.github.io/2017/08/26/building-beautiful-dashboards-with-superset.html
+## NLP/Summarization 
+1. Blog : Natural Language Processing is Fun : [Link](https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e)
+2. Blog : A Practitioner's Guide to Natural Language Processing (Part I) : [Link](https://towardsdatascience.com/a-practitioners-guide-to-natural-language-processing-part-i-processing-understanding-text-9f4abfd13e72)
+3. Text Analytics with Python (Chapter 4 : Text Summarization) : [github Link](https://github.com/dipanjanS/text-analytics-with-python/tree/master/Old_Edition_v1/notebooks/Ch05_Text_Summarization)
