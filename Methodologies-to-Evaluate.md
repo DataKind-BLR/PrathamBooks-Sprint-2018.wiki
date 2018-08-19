@@ -33,7 +33,7 @@ Here are the different methodologies which can be utilized for building prototyp
         - Latent Semantic Analysis
         - TextRank - [PyTextRank](https://github.com/DataKind-BLR/PrathamBooks-Sprint-2018/wiki/Methodologies-to-Evaluate), [Gensim](https://github.com/megansquire/masteringDM/blob/master/ch7/gensimSummarize.py)
       - Abstraction Based Techniques
-
+ 
 #### Reference
 - Blog : Natural Language Processing is Fun : [Link](https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e)
 - Blog : A Practitioner's Guide to Natural Language Processing (Part I) : [Link](https://towardsdatascience.com/a-practitioners-guide-to-natural-language-processing-part-i-processing-understanding-text-9f4abfd13e72)
@@ -41,3 +41,4 @@ Here are the different methodologies which can be utilized for building prototyp
 - [Automatic Keyphrase Extraction: A Survey of the State of the Art](http://www.hlt.utdallas.edu/~saidul/acl14.pdf)
 - Conundrums in Unsupervised Keyphrase Extraction:
 Making Sense of the State-of-the-Art - [Link](https://aclweb.org/anthology/C/C10/C10-2042.pdf)
+- Research Paper: [A Concept Analysis Scheme of Simple Stories for Learning Resources through Extraction of Domain-based Multimedia Elements](http://online-journals.org/index.php/i-jim/article/download/6568/4357)
