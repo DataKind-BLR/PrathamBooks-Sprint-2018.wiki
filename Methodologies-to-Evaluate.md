@@ -31,7 +31,7 @@ Here are the different methodologies which can be utilized for building prototyp
     - **Automated Document Summarization** :
       - Extraction Based Techniques
         - Latent Semantic Analysis
-        - TextRank 
+        - TextRank - [PyTextRank](https://github.com/DataKind-BLR/PrathamBooks-Sprint-2018/wiki/Methodologies-to-Evaluate), [Gensim](https://github.com/megansquire/masteringDM/blob/master/ch7/gensimSummarize.py)
       - Abstraction Based Techniques
 
 #### Reference
